@@ -12,5 +12,158 @@ boby {
   background-position: 50% 75%;
   
 
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #141414;
+    color: white;
+}
+
+/* Cabeçalho */
+.cabeçalho {
+    background-color: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    border-bottom: 3px solid #e50914;
+}
+
+.cabeçalho-título {
+    color: #e50914;
+    font-size: 32px;
+    text-transform: uppercase;
+}
+
+.cabeçalho-logo {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+/* Área principal */
+main {
+    padding: 40px 20px;
+}
+
+.filmes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* Estilo dos filmes */
+.filme-1,
+.filme-3,
+.filme-4 {
+    background-color: #222222;
+    width: 320px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+/* Efeito ao passar o mouse */
+.filme-1:hover,
+.filme-3:hover,
+.filme-4:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(229, 9, 20, 0.4);
+}
+
+/* Títulos dos filmes */
+.filmes h2,
+.filmes h3,
+.filmes h4 {
+    color: #e50914;
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+
+/* Imagens dos filmes */
+.filmes img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    background-color: #333333;
+}
+
+/* Sinopses */
+.sinopse2,
+.sinopse3,
+.sinopse4 {
+    color: #dddddd;
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* Rodapé */
+.rodapé {
+    background-color: #000000;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    border-top: 3px solid #e50914;
+}
+
+.rodapé p {
+    color: white;
+    font-size: 16px;
+}
+
+.rodapé img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.rodapé img:hover {
+    transform: scale(1.15);
+}
+
+/* Responsividade para celulares */
+@media (max-width: 600px) {
+    .cabeçalho {
+        padding: 15px;
+    }
+
+    .cabeçalho-título {
+        font-size: 22px;
+    }
+
+    .cabeçalho-logo {
+        width: 50px;
+        height: 50px;
+    }
+
+    .filme-1,
+    .filme-3,
+    .filme-4 {
+        width: 100%;
+    }
+
+    .rodapé {
+        flex-direction: column;
+    }
+}
+
 
 }
